@@ -3,126 +3,334 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111111">
-<title>Hustler Brothers Ltd. | Digital Business Card</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102746">
+
+<title>Hustler Brothers Ltd. | Connect With Us</title>
 <meta name="description" content="Connect with Hustler Brothers Ltd. - Edmonton General Contractor.">
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-font-family:Arial,sans-serif;
-background:#101010;
-color:white;
-min-height:100vh;
-display:flex;
-justify-content:center;
-padding:25px 15px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.card{
-width:100%;max-width:420px;
-background:#191919;
-border:1px solid #b99752;
-border-radius:20px;
-overflow:hidden;
-text-align:center;
-box-shadow:0 15px 50px #000;
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #08182b;
+    color: white;
+    min-height: 100vh;
+    padding: 35px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
-.top{padding:30px 22px 22px}
-.logo{
-width:115px;height:115px;object-fit:contain;
-background:white;border-radius:12px;padding:5px;
-margin-bottom:18px;
+
+.card {
+    width: 100%;
+    max-width: 460px;
+    background: linear-gradient(155deg, #17385f, #0b203b 65%, #08182b);
+    border: 1px solid rgba(220,180,91,.65);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 70px rgba(0,0,0,.5);
+    position: relative;
 }
-h1{font-size:25px;color:#d7b56d;letter-spacing:1px}
-.tagline{color:#ccc;font-size:13px;margin-top:9px}
-.line{height:1px;background:#806532;margin:20px 0}
-.description{color:#ddd;font-size:14px;line-height:1.7;padding:0 12px}
-.buttons{padding:5px 22px 25px;display:grid;gap:12px}
-.btn{
-display:flex;align-items:center;justify-content:center;
-gap:10px;padding:15px;
-border-radius:10px;text-decoration:none;
-font-weight:bold;font-size:15px;
-background:#d7b56d;color:#111;
-transition:.2s;
+
+.gold-line {
+    height: 5px;
+    background: linear-gradient(90deg,#94702e,#f1d58d,#b58a3c);
 }
-.btn:hover{background:#f0d59b}
-.btn.secondary{
-background:#252525;color:#e1c17e;
-border:1px solid #806532;
+
+.header {
+    text-align: center;
+    padding: 38px 25px 25px;
 }
-.footer{padding:18px;background:#111;color:#aaa;font-size:12px;line-height:1.8}
-.footer strong{color:#d7b56d}
+
+.logo-frame {
+    width: 145px;
+    height: 145px;
+    margin: 0 auto 23px;
+    border: 2px solid #d8b56e;
+    border-radius: 50%;
+    padding: 7px;
+    background: #fff;
+    box-shadow: 0 0 25px rgba(218,181,105,.15);
+    overflow: hidden;
+}
+
+.logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.company {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #f0d18a;
+    line-height: 1.3;
+}
+
+.subtitle {
+    margin-top: 9px;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.gold-divider {
+    width: 65px;
+    height: 2px;
+    margin: 22px auto;
+    background: linear-gradient(90deg,#a77e36,#f0d18a);
+}
+
+.intro {
+    color: #dce5ef;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.intro strong {
+    color: #f0d18a;
+}
+
+.services {
+    margin: 0 23px 25px;
+    padding: 20px 15px;
+    border-top: 1px solid rgba(221,183,107,.4);
+    border-bottom: 1px solid rgba(221,183,107,.4);
+    text-align: center;
+}
+
+.services-title {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #e4c27b;
+    margin-bottom: 12px;
+}
+
+.services p {
+    font-size: 13px;
+    color: #e4eaf1;
+    line-height: 2;
+}
+
+.contact-area {
+    padding: 0 25px 27px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 11px;
+    color: #d8b56e;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.buttons {
+    display: grid;
+    gap: 11px;
+}
+
+.btn {
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 11px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    transition: .25s ease;
+}
+
+.btn.primary {
+    background: linear-gradient(120deg,#c49a4c,#f1d995,#c49a4c);
+    color: #102746;
+    border: 1px solid #f4d997;
+}
+
+.btn.secondary {
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(221,183,107,.5);
+    color: #f0d18a;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(0,0,0,.2);
+}
+
+.btn .symbol {
+    font-size: 19px;
+}
+
+.footer {
+    background: rgba(0,0,0,.22);
+    border-top: 1px solid rgba(221,183,107,.35);
+    text-align: center;
+    padding: 22px 15px;
+}
+
+.footer strong {
+    display: block;
+    font-size: 12px;
+    color: #f0d18a;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.footer span {
+    color: #b8c5d5;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+@media(max-width:380px) {
+    .company {font-size:21px;}
+    .header {padding:30px 17px 20px;}
+    .contact-area {padding:0 17px 22px;}
+}
 </style>
 </head>
+
 <body>
-<div class="card">
-<div class="top">
 
-<img class="logo" src="/images/logo.jpg" alt="Hustler Brothers Ltd. Logo">
+<main class="card">
 
-<h1>HUSTLER BROTHERS LTD.</h1>
-<p class="tagline">GENERAL CONTRACTOR</p>
+<div class="gold-line"></div>
 
-<div class="line"></div>
+<header class="header">
 
-<p class="description">
-Commercial & Residential Renovations<br>
-Development • Decks • Fences • Landscaping
-</p>
+    <div class="logo-frame">
+        <img src="/images/logo.jpg"
+             alt="Hustler Brothers Ltd Logo"
+             class="logo">
+    </div>
 
-</div>
+    <h1 class="company">HUSTLER BROTHERS LTD.</h1>
 
-<div class="buttons">
+    <p class="subtitle">GENERAL CONTRACTOR</p>
 
-<a class="btn" href="tel:+17806957075">☎ Call Us</a>
+    <div class="gold-divider"></div>
 
-<a class="btn" href="https://hustlerbrothersltd.ca/">🌐 Visit Our Website</a>
+    <p class="intro">
+        Building Quality.<br>
+        Delivering Excellence.<br>
+        <strong>Edmonton & Surrounding Areas</strong>
+    </p>
 
-<a class="btn" href="mailto:hustlerbrothersltd@gmail.com">✉ Send Email</a>
+</header>
 
-<a class="btn secondary" href="https://wa.me/17806957075">WhatsApp Us</a>
+<section class="services">
 
-<a class="btn secondary" href="#" id="saveContact">＋ Save Our Contact</a>
+    <h2 class="services-title">OUR SPECIALTIES</h2>
 
-<a class="btn secondary" href="#" id="googleReview">★ Leave a Google Review</a>
+    <p>
+        Commercial & Residential Renovations<br>
+        Property Development<br>
+        Custom Decks & Fences<br>
+        Landscaping & Outdoor Projects
+    </p>
 
-</div>
+</section>
 
-<div class="footer">
-<strong>EDMONTON & SURROUNDING AREAS</strong><br>
-Hustler Brothers Ltd.<br>
-780-695-7075
-</div>
-</div>
+<section class="contact-area">
+
+    <h2 class="section-title">LET'S CONNECT</h2>
+
+    <div class="buttons">
+
+        <a class="btn primary" href="tel:+17806957075">
+            <span class="symbol">☎</span>
+            CALL OUR TEAM
+        </a>
+
+        <a class="btn secondary"
+           href="https://hustlerbrothersltd.ca/">
+            <span class="symbol">⌂</span>
+            VISIT OUR WEBSITE
+        </a>
+
+        <a class="btn secondary"
+           href="mailto:hustlerbrothersltd@gmail.com">
+            <span class="symbol">✉</span>
+            SEND AN EMAIL
+        </a>
+
+        <a class="btn secondary"
+           href="https://wa.me/17806957075">
+            <span class="symbol">◉</span>
+            WHATSAPP
+        </a>
+
+        <a class="btn primary" href="#" id="saveContact">
+            <span class="symbol">＋</span>
+            SAVE OUR CONTACT
+        </a>
+
+        <a class="btn secondary"
+           href="https://www.google.com/search?q=Hustler+Brothers+Ltd+Edmonton+reviews"
+           target="_blank" rel="noopener">
+            <span class="symbol">★</span>
+            GOOGLE REVIEWS
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <strong>HUSTLER BROTHERS LTD.</strong>
+
+    <span>780-695-7075</span><br>
+
+    <span>hustlerbrothersltd@gmail.com</span><br><br>
+
+    <span>PROUDLY SERVING EDMONTON, ALBERTA</span>
+
+</footer>
+
+<div class="gold-line"></div>
+
+</main>
 
 <script>
-document.getElementById("saveContact").addEventListener("click",function(e){
-e.preventDefault();
+document.getElementById("saveContact").addEventListener("click", function(e) {
+    e.preventDefault();
 
-const vcard = `BEGIN:VCARD
-VERSION:3.0
-FN:Hustler Brothers Ltd.
-ORG:Hustler Brothers Ltd.
-TEL;TYPE=WORK,CELL:+17806957075
-EMAIL:hustlerbrothersltd@gmail.com
-URL:https://hustlerbrothersltd.ca/
-ADR;TYPE=WORK:;;Edmonton;Alberta;;Canada
-END:VCARD`;
+    const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "FN:Hustler Brothers Ltd.",
+        "ORG:Hustler Brothers Ltd.",
+        "TEL;TYPE=WORK,VOICE:+17806957075",
+        "EMAIL:hustlerbrothersltd@gmail.com",
+        "URL:https://hustlerbrothersltd.ca/",
+        "ADR;TYPE=WORK:;;Edmonton;Alberta;;Canada",
+        "END:VCARD"
+    ].join("\r\n");
 
-const blob=new Blob([vcard],{type:"text/vcard"});
-const url=URL.createObjectURL(blob);
-const a=document.createElement("a");
-a.href=url;
-a.download="Hustler-Brothers-Ltd.vcf";
-a.click();
-URL.revokeObjectURL(url);
-});
+    const blob = new Blob([vcard], {type:"text/vcard"});
+    const url = URL.createObjectURL(blob);
 
-document.getElementById("googleReview").addEventListener("click",function(e){
-e.preventDefault();
-alert("Google Review link will be added after we configure your review URL.");
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "Hustler-Brothers.vcf";
+    link.click();
+
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 </script>
+
 </body>
 </html>
