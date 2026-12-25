@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>Hustler Brothers Ltd. | Digital Business Card</title>
+<meta name="description" content="Connect with Hustler Brothers Ltd. - Edmonton General Contractor.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Arial,sans-serif;
+background:#101010;
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+padding:25px 15px;
+}
+.card{
+width:100%;max-width:420px;
+background:#191919;
+border:1px solid #b99752;
+border-radius:20px;
+overflow:hidden;
+text-align:center;
+box-shadow:0 15px 50px #000;
+}
+.top{padding:30px 22px 22px}
+.logo{
+width:115px;height:115px;object-fit:contain;
+background:white;border-radius:12px;padding:5px;
+margin-bottom:18px;
+}
+h1{font-size:25px;color:#d7b56d;letter-spacing:1px}
+.tagline{color:#ccc;font-size:13px;margin-top:9px}
+.line{height:1px;background:#806532;margin:20px 0}
+.description{color:#ddd;font-size:14px;line-height:1.7;padding:0 12px}
+.buttons{padding:5px 22px 25px;display:grid;gap:12px}
+.btn{
+display:flex;align-items:center;justify-content:center;
+gap:10px;padding:15px;
+border-radius:10px;text-decoration:none;
+font-weight:bold;font-size:15px;
+background:#d7b56d;color:#111;
+transition:.2s;
+}
+.btn:hover{background:#f0d59b}
+.btn.secondary{
+background:#252525;color:#e1c17e;
+border:1px solid #806532;
+}
+.footer{padding:18px;background:#111;color:#aaa;font-size:12px;line-height:1.8}
+.footer strong{color:#d7b56d}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="top">
+
+<img class="logo" src="/images/logo.jpg" alt="Hustler Brothers Ltd. Logo">
+
+<h1>HUSTLER BROTHERS LTD.</h1>
+<p class="tagline">GENERAL CONTRACTOR</p>
+
+<div class="line"></div>
+
+<p class="description">
+Commercial & Residential Renovations<br>
+Development • Decks • Fences • Landscaping
+</p>
+
+</div>
+
+<div class="buttons">
+
+<a class="btn" href="tel:+17806957075">☎ Call Us</a>
+
+<a class="btn" href="https://hustlerbrothersltd.ca/">🌐 Visit Our Website</a>
+
+<a class="btn" href="mailto:hustlerbrothersltd@gmail.com">✉ Send Email</a>
+
+<a class="btn secondary" href="https://wa.me/17806957075">WhatsApp Us</a>
+
+<a class="btn secondary" href="#" id="saveContact">＋ Save Our Contact</a>
+
+<a class="btn secondary" href="#" id="googleReview">★ Leave a Google Review</a>
+
+</div>
+
+<div class="footer">
+<strong>EDMONTON & SURROUNDING AREAS</strong><br>
+Hustler Brothers Ltd.<br>
+780-695-7075
+</div>
+</div>
+
+<script>
+document.getElementById("saveContact").addEventListener("click",function(e){
+e.preventDefault();
+
+const vcard = `BEGIN:VCARD
+VERSION:3.0
+FN:Hustler Brothers Ltd.
+ORG:Hustler Brothers Ltd.
+TEL;TYPE=WORK,CELL:+17806957075
+EMAIL:hustlerbrothersltd@gmail.com
+URL:https://hustlerbrothersltd.ca/
+ADR;TYPE=WORK:;;Edmonton;Alberta;;Canada
+END:VCARD`;
+
+const blob=new Blob([vcard],{type:"text/vcard"});
+const url=URL.createObjectURL(blob);
+const a=document.createElement("a");
+a.href=url;
+a.download="Hustler-Brothers-Ltd.vcf";
+a.click();
+URL.revokeObjectURL(url);
+});
+
+document.getElementById("googleReview").addEventListener("click",function(e){
+e.preventDefault();
+alert("Google Review link will be added after we configure your review URL.");
+});
+</script>
+</body>
+</html>
